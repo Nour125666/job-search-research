@@ -770,3 +770,235 @@ Original #	Company / role	Previously claimed geography	Previous source type	Old 
 198	ScaleOps — Technical Account Manager Lead	USA only	Job-board category listing	Previous source	Removed from worldwide list	Country-restricted: not a worldwide role
 199	Granicus — Senior Technical Support Representative	Puerto Rico only	Job-board category listing	Previous source	Removed from worldwide list	Country-restricted: not a worldwide role
 200	Boldr — Senior Technical Support Advocate	Philippines only	Job-board category listing	Previous source	Removed from worldwide list	Country-restricted: not a worldwide role
+
+Remote jobs accessible from Tunisia — 24 December 2026
+26 opportunities, with all Canonical positions removed.
+
+Ranking criteria:
+1. Eligibility to work remotely from Tunisia.
+2. How realistically you could get hired based on your STARZ Electronics experience.
+3. Match with your procurement, electronics, technical and customer communication skills.
+4. Salary potential, stability and career development.
+The ranking is my assessment of your suitability, not a statistically measured hiring probability.
+A. Highest priority — Apply first
+1. SAAMP — Industrial Buyer / Acheteur Fournisseurs
+- Salary: Confidential
+- Tunisia eligibility: Confirmed
+- Experience: Minimum 3 years in purchasing
+- Very strong match with your procurement experience.
+- Deadline: 31 December 2026. 
+  Tanitjobs.com
+https://www.tanitjobs.com/job/2080305/acheteur-se-fournisseurs-h-f-m%C3%A9taux-pr%C3%A9cieux-3-ans-d-exp%C3%A9rience-100-t%C3%A9l%C3%A9travail-t%C3%A9l%C3%A9travail/
+
+2. BackOff Solutions — Sales Administration and Import Coordinator
+- Salary: 1,000–1,500 TND
+- Tunisia eligibility: Confirmed
+- Permanent contract, fully remote.
+- Excellent match with your purchase order, import, logistics and supplier coordination experience.
+- Main disadvantage: Relatively low salary. 
+  Tanitjobs.com
+https://www.tanitjobs.com/job/2085205/assistant-e-administration-des-ventes-adv-h-f-commandes-import-et-facturation-cdi-100-t%C3%A9l%C3%A9travail-t%C3%A9l%C3%A9travail/
+
+3. SupportYourApp — French and English Technical Support Consultant
+- Salary: Paid in USD; amount undisclosed.
+- Tunisia eligibility: Confirmed
+- Minimum six months of customer and technical support experience.
+- French and English C1 required.
+- Strong opportunity combining technical knowledge and communication. 
+  No Commute Jobs
+https://apply.workable.com/j/B4F6D7CC18
+
+Alternative careers page if the application redirects:
+https://apply.workable.com/supportyourapp/
+
+4. SOTI — Bilingual Sales Development Representative
+- Salary: Undisclosed
+- Tunisia eligibility: Explicitly confirmed
+- Full-time employment through an employer of record.
+- Requires 1–2 years of outbound B2B sales experience.
+- Good opportunity to transition from industrial procurement into international technology sales. 
+  Bilingual French & English+1
+https://soti.wd3.myworkdayjobs.com/careers/job/Morocco---Remote/Sales-Development-Representative---Bilingual-French---English_R10637
+
+5. Hire Hangar — Account Executive, Supply Chain and Distribution
+- Salary: $1,500–2,500/month
+- Tunisia eligibility: Confirmed
+- B2B sales, account management and supply chain coordination.
+- Your industrial experience is relevant, although outbound sales experience is important. 
+  jobs.ashbyhq.com+1
+https://jobs.ashbyhq.com/hirehangar/5b4a663a-d821-42b9-9e8d-ceb2299cf58f
+
+6. Storyteller — AI-Native QA Engineer
+- Salary: Up to €20,000/year (€1,667/month equivalent).
+- Tunisia eligibility: Explicitly confirmed
+- Full-time contractor.
+- Previous formal QA job title is not required.
+- Particularly interesting given your programming, Linux, debugging and engineering experience. 
+  Career Page
+https://storyteller.applytojob.com/apply/Vm0eM83Y8z/QA-Engineer-AI-Native
+
+7. Hire Hangar — Growth and Marketing Associate
+- Salary: $1,000–1,200/month
+- Tunisia eligibility: Confirmed
+- Requires 1–2 years of experience in marketing, sales development or growth.
+- Good international career opportunity if you want to move into commercial operations. 
+  Himalayas+1
+https://jobs.ashbyhq.com/hirehangar/451d78a1-6cba-4c40-9afc-d50322e5f8f9
+B. Good opportunities — Apply next
+8. SupportYourApp — VPS and Trading Technical Support Consultant
+- Salary: Paid in USD; amount undisclosed.
+- Tunisia eligibility: Confirmed
+- Requires technical support, VPS, Windows Server and Linux knowledge.
+- Trading platform familiarity is also important. 
+  SupportYourApp+1
+https://apply.workable.com/supportyourapp/j/469E6598E5/apply
+
+9. CLOSYON / Topline — Telecom and Network Technical Support
+- Salary: 1,310 TND net/month
+- Tunisia eligibility: Confirmed
+- Permanent employment with CNSS.
+- Relevant to technical troubleshooting and networking. 
+  Tanitjobs.com
+https://www.tanitjobs.com/job/2086658/technicien-ne-support-%C3%A0-distance-t%C3%A9l%C3%A9coms-et-r%C3%A9seaux-h-f-cdi-t%C3%A9l%C3%A9travail-voip-ipbx-tunis/
+
+10. SupportYourApp — English Technical Support Consultant
+- Salary: Paid in USD; amount undisclosed.
+- Tunisia eligibility: Confirmed
+- Requires at least three years of technical support experience.
+- SQL and Postman skills are important.
+- Additional opportunity not included in the previous list. 
+  SupportYourApp+1
+https://apply.workable.com/supportyourapp/j/5E5568E143/apply
+
+11. goFLUENT — Corporate French Trainer
+- Salary: Undisclosed
+- Tunisia eligibility: Confirmed
+- Remote freelance position, 30 hours per week.
+- Requires excellent French communication skills; teaching experience is preferred. 
+  goFLUENT
+https://careers.gofluent.com/jobs/8173492-corporate-french-trainer
+
+12. Storyteller — Site Reliability / Production Engineer
+- Salary: Up to €25,000/year (€2,083/month equivalent).
+- Tunisia eligibility: Explicitly confirmed
+- Full-time contractor.
+- Technical troubleshooting, automation and production incident management.
+- Previous SRE job title is not mandatory.
+- Evening and overnight coverage required. 
+  Career Page
+https://storyteller.applytojob.com/apply/tywsnik1iv/site-reliability-production-engineer
+
+13. QRCOM — B2B/B2C Telephone Sales Representative
+- Salary: 1,500–1,700 TND/month
+- Tunisia eligibility: Confirmed
+- Fully remote.
+- Previous telephone sales experience required. 
+  Keejob
+https://www.keejob.com/offres-emploi/251090/t%C3%A9l%C3%A9vendeurs-exp%C3%A9riment%C3%A9s/?source=company
+
+14. Storm Ideas — AI-First Product Designer
+- Salary: Up to €16,000/year (€1,333/month equivalent).
+- Tunisia eligibility: Confirmed
+- Full-time contractor.
+- Requires UI/UX design and AI-assisted prototyping skills.
+- Potential option if you can demonstrate relevant projects. 
+  Career Page
+https://stormideas.applytojob.com/apply/Nuv9QYS53n/AIFirst-Product-Designer
+C. More challenging opportunities
+15. Hire Hangar — Client-Facing Account Executive
+- Salary: $1,000–2,500/month
+- Tunisia eligibility: Confirmed
+- Requires proven sales closing experience and previous remote work with US or UK companies.
+- Attractive salary but more restrictive experience requirements. 
+  StillOpen
+https://jobs.ashbyhq.com/hirehangar/05372bd9-92cc-493e-96fa-d62e584c98c3
+
+16. Huzzle — French-Speaking Sales Development Representative
+- Salary: Undisclosed
+- Tunisia eligibility: Confirmed
+- Requires specialized experience in sales involving wealthy clients and investment services. 
+  Huzzle
+https://apply.workable.com/huzzle/j/F7AE38CEAB/
+
+17. Müller's Solutions — Business Development Manager
+- Salary: Undisclosed
+- Tunisia eligibility: Confirmed
+- Requires five or more years of IT-related business development experience.
+- Relevant to technical commercial work but a senior-level position. 
+  Müller`s Solutions
+https://apply.workable.com/mullers-solutions-1/j/4CD0335958/apply
+
+18. Nexus Way — Junior WordPress Developer
+- Salary: Undisclosed
+- Tunisia eligibility: Confirmed
+- Fully remote.
+- Personal WordPress projects or a portfolio can support your application. 
+  Tanitjobs.com
+https://www.tanitjobs.com/job/2080215/d%C3%A9veloppeur-wordpress-junior-h-f-sites-vitrines-et-e-commerce-100-t%C3%A9l%C3%A9travail-t%C3%A9l%C3%A9travail/
+
+19. IN-VR — Commercial and Account Management Intern
+- Salary: Undisclosed
+- Tunisia eligibility: Confirmed
+- International energy industry.
+- Relevant to your commercial and energy-sector background, but classified as an internship. 
+  SmartRecruiters
+https://jobs.smartrecruiters.com/in-vr/744000164634149-commercial-and-account-management-intern-remote-
+D. Freelance and additional income opportunities
+These are worth applying to alongside regular jobs, but they do not guarantee consistent working hours or monthly income.
+
+20. YPAI — AI Model Evaluator
+- Advertised rate: 44–170 TND/hour
+- Tunisia eligibility: Confirmed
+- Evaluate AI-generated answers and identify errors. 
+  YPAI Jobs
+https://freelancer.ypai.ai/jobs/openings/model-evaluator-tn
+
+21. YPAI — Data Annotator
+- Advertised rate: 33–73 TND/hour
+- Tunisia eligibility: Confirmed
+- Previous annotation experience is not mandatory. 
+  YPAI Jobs
+https://freelancer.ypai.ai/jobs/openings/data-annotator-tn
+
+22. Lionbridge — French Language Audio Tasks
+- Advertised rate: $12/hour
+- Tunisia eligibility: Explicitly confirmed
+- Remote French speech recording projects. 
+  New
+https://jobs.eu.lever.co/lionbridge/5183ee94-68f4-453b-9916-3415c183a8e3/apply
+
+23. YPAI — Text and NLP Annotator
+- Advertised rate: 33–73 TND/hour
+- Tunisia eligibility: Confirmed
+- Language-based AI data annotation. 
+  YPAI Jobs
+https://freelancer.ypai.ai/jobs/openings/text-annotator-tn
+
+24. YPAI — Conversational Speech Contributor
+- Advertised rate: 21–34 TND/hour
+- Tunisia eligibility: Confirmed
+- Freelance speech and conversational data projects. 
+  YPAI Jobs
+https://freelancer.ypai.ai/jobs/openings/conversational-speech-contributor-tn
+
+25. Perle — Tunisian Arabic Audio Transcriber
+- Salary: Per task or audio minute; exact rates undisclosed.
+- Tunisia eligibility: Confirmed
+- Requires two years of relevant transcription, translation or linguistic experience. 
+  ats.rippling.com
+https://winnow.perle.ai/jobs/97d64766-6faf-4d20-a37c-198106f83748
+
+26. Welo Data — Arabic AI Trainers Network
+- Salary: Project-dependent
+- Tunisia eligibility: Explicitly confirmed
+- AI evaluation, annotation and language projects.
+- This is a contributor network, not an immediate job vacancy. 
+  Arabic
+https://jobs.lever.co/weloglobal/a905b7ef-1a1f-4470-ac7a-26de46b06d08/apply
+My personal top five for your career
+1. SAAMP — Closest to your existing procurement experience.
+2. Hire Hangar (Supply Chain) — Best combination of industrial relevance and published salary.
+3. SOTI — International technology sales career.
+4. Storyteller QA Engineer — Excellent opportunity to transition into software engineering.
+5. SupportYourApp — Relatively accessible technical support opportunity.
+Verification note: All 26 opportunities explicitly include Tunisia in their advertised eligibility or location. I rechecked their listings, but I cannot confirm successful application submission or guarantee hiring. Abracon, UPPCONN, obsolete vacancies and Canonical have been excluded.
